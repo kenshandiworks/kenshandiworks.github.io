@@ -179,10 +179,10 @@ footer h2{color:#fff}
   .hero h1{font-size:2rem}
   .about-grid,.info-grid,footer .foot-grid{grid-template-columns:1fr}
   .topbar nav{display:none}
-  .topbar .wrap{gap:6px;padding-top:7px;padding-bottom:7px;padding-left:10px;padding-right:10px}
-  .brand{font-size:.94rem;gap:6px;min-width:0}
-  .brand-logo{width:32px;height:32px}
-  .callbtn{padding:7px 10px;font-size:.8rem}
+  .topbar .wrap{gap:8px;padding-top:8px;padding-bottom:8px;padding-left:12px;padding-right:12px}
+  .brand{font-size:1.08rem;gap:8px;min-width:0}
+  .brand-logo{width:40px;height:40px}
+  .callbtn{padding:8px 13px;font-size:.9rem}
   .phone-big{font-size:1.45rem}
   section{padding:38px 0}
 }
