@@ -179,6 +179,10 @@ footer h2{color:#fff}
   .hero h1{font-size:2rem}
   .about-grid,.info-grid,footer .foot-grid{grid-template-columns:1fr}
   .topbar nav{display:none}
+  .topbar .wrap{gap:8px;padding-top:8px;padding-bottom:8px}
+  .brand{font-size:1.02rem;gap:7px}
+  .brand-logo{width:36px;height:36px}
+  .callbtn{padding:8px 12px;font-size:.88rem}
   .phone-big{font-size:1.45rem}
   section{padding:38px 0}
 }
